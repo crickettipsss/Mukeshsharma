@@ -5,6 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Play Boy</title>
+
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -18,10 +19,12 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '2315083479350351');
 fbq('track', 'PageView');
 </script>
+
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=2315083479350351&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+
 <style>
 * {
   box-sizing: border-box;
@@ -58,28 +61,21 @@ body {
   box-shadow: 0 10px 35px rgba(0,0,0,.25);
 }
 
+/* Custom Logo */
 .logo {
-  width: clamp(48px, 8vh, 66px);
-  height: clamp(48px, 8vh, 66px);
+  width: clamp(65px, 11vh, 85px);
+  height: clamp(65px, 11vh, 85px);
   margin: 0 auto 12px;
-  background: #071525;
   border-radius: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
+  overflow: hidden;
   box-shadow: 0 0 12px #00baff55;
 }
 
-.logo span {
-  font-size: 29px;
-  line-height: 32px;
-}
-
-.logo small {
-  font-size: 8px;
-  font-weight: bold;
-  color: #ffd84b;
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 h1 {
@@ -156,8 +152,7 @@ h1 {
 <div class="card">
 
   <div class="logo">
-    <span>🐰</span>
-    <small>PLAY BOY</small>
+    <img src="logo.jpg" alt="Play Boy Logo">
   </div>
 
   <h1>Play Boy</h1>
